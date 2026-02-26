@@ -1,0 +1,18 @@
+camera:
+  target_fps: 5
+  video_path: "D:/WildguardAI/Project/wildguard_ai/Dataset/new3.mp4"
+
+motion:
+  threshold: 0.02
+
+temporal:
+  window_size: 30
+
+fusion:
+  w_vision: 0.8
+  w_env: 0.2
+
+logging:
+  log_dir: "D:/WildguardAI/Project/wildguard_ai/logs"  # LINUX - "/home/pi/wildguard_ai/logs"
+  max_bytes: 50000 #5MB limit for each log file
+  backup_count: 3
